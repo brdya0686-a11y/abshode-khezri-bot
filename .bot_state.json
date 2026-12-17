@@ -1,16 +1,7 @@
 {
-  "last_time": "2026-12-17T07:27:12+00:00",
-  "last_signature": "[[\"نقدی\", {\"خرید\": 109315000, \"فروش\": 109405000}]]",
+  "last_time": "2026-12-17T14:34:11+00:00",
+  "last_signature": "[[\"نقدی\", {\"خرید\": 108035000, \"فروش\": 108125000}]]",
   "seen": [
-    "valaneia_gold/424977",
-    "alizadeyazd/1601513",
-    "valaneia_gold/424980",
-    "valaneia_gold/426165",
-    "valaneia_gold/426168",
-    "alizadeyazd/1603981",
-    "valaneia_gold/426173",
-    "alizadeyazd/1603997",
-    "valaneia_gold/426184",
     "alizadeyazd/1604024",
     "alizadeyazd/1609821",
     "valaneia_gold/428559",
@@ -81,7 +72,16 @@
     "valaneia_gold/461628",
     "alizadeyazd/1682737",
     "alizadeyazd/1682744",
-    "alizadeyazd/1682761"
+    "alizadeyazd/1682761",
+    "valaneia_gold/463675",
+    "alizadeyazd/1687229",
+    "valaneia_gold/463685",
+    "alizadeyazd/1687241",
+    "valaneia_gold/463694",
+    "alizadeyazd/1687269",
+    "valaneia_gold/463700",
+    "valaneia_gold/463704",
+    "alizadeyazd/1687281"
   ],
   "daily": {
     "2026-12-13": {
@@ -219,30 +219,44 @@
     "2026-12-17": {
       "نرخ مثقال | مثقال | فروش": {
         "high": 110025000,
-        "low": 109975000,
+        "low": 108585000,
         "first": 110025000,
-        "last": 109975000,
-        "count": 3
+        "last": 108585000,
+        "count": 4
       },
       "نرخ مثقال | مثقال | خرید": {
         "high": 109645000,
-        "low": 109595000,
+        "low": 108195000,
         "first": 109645000,
-        "last": 109595000,
-        "count": 3
+        "last": 108195000,
+        "count": 4
       },
       "نقدی | مثقال | فروش": {
         "high": 109700000,
-        "low": 109655000,
+        "low": 108360000,
         "first": 109700000,
-        "last": 109655000,
-        "count": 2
+        "last": 108375000,
+        "count": 8
       },
       "نقدی | مثقال | خرید": {
         "high": 109320000,
-        "low": 109265000,
+        "low": 107975000,
         "first": 109320000,
-        "last": 109265000,
+        "last": 107985000,
+        "count": 8
+      },
+      "پس‌فردایی | مثقال | فروش": {
+        "high": 108630000,
+        "low": 108600000,
+        "first": 108600000,
+        "last": 108630000,
+        "count": 2
+      },
+      "پس‌فردایی | مثقال | خرید": {
+        "high": 108240000,
+        "low": 108210000,
+        "first": 108210000,
+        "last": 108240000,
         "count": 2
       }
     }
